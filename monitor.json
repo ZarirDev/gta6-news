@@ -206,6 +206,17 @@
       "excerpt": "New contender omonkey surges to #1 at 20% progress with shaders loading in Lucia's prison at ~5 FPS and slow player movement, streamed live on Rumble.",
       "draft": false
     },
+    "project-neptune-vi-release-videos-hydra-nov28": {
+      "slug": "project-neptune-vi-release-videos-hydra-nov28",
+      "title": "Project Neptune (Neptune_VI) Releases Publicly at #5 (58%) With 3 Gameplay Clips + VIctory-Hydra Launches",
+      "date": "2026-11-28T16:35:00Z",
+      "tag": "news",
+      "author": "GTA6 Recomp Team",
+      "repo": "victory",
+      "image": "/assets/img/posts/neptune-city-poster.jpg",
+      "excerpt": "Project NeptuneVI v1.0.2 \u0026 GPL-3.0 source release publicly (zm0kiemedia/Neptune_VI at 300★) with @zm0kie's AMD CPU optimizations, Fast/Sharp modes, 3 new gameplay videos, and ToLIManl/VIctory-Hydra.",
+      "draft": false
+    },
     "rorodev6-victory-series-s-mode-7-9fps-rx6700xt": {
       "slug": "rorodev6-victory-series-s-mode-7-9fps-rx6700xt",
       "title": "rorodev6/victory Hits 7–9 FPS with Bodies on RX 6700 XT via Series S Mode (3× Speedup)",
@@ -282,8 +293,19 @@
       "image": "",
       "excerpt": "trustno1-coder/VIctory-NVIDIA rockets to 3,858★ (#1 at 64%) with DLSS, Frame Generation, 80% story, and 1.0 stability after GitHub removes Belobug and VIctory-7900XTX over Terms of Service.",
       "draft": false
+    },
+    "victory-nvidia-6024-stars-f1-keybinds-hydra-21fps-nov28": {
+      "slug": "victory-nvidia-6024-stars-f1-keybinds-hydra-21fps-nov28",
+      "title": "VIctory-NVIDIA Hits 6,024★ With F1 Mouse \u0026 Keybinds, VIctory-Hydra Reaches 21.67 Base FPS \u0026 Palmetto Hits Menus",
+      "date": "2026-11-28T17:00:00Z",
+      "tag": "news",
+      "author": "GTA6 Recomp Team",
+      "repo": "victory",
+      "image": "",
+      "excerpt": "trustno1-coder/VIctory-NVIDIA passes 6,024★ with F1 mouse \u0026 keyboard bindings, ToLIManl/VIctory-Hydra hits 21.67 base FPS (+38.8%), Hyphen merges run-403 water fixes, and Palmetto reaches first-menus.",
+      "draft": false
     }
   },
-  "total_notified": 19,
-  "last_new_post_at": "2026-11-28T13:37:38Z"
+  "total_notified": 21,
+  "last_new_post_at": "2026-11-28T21:19:28Z"
 }
