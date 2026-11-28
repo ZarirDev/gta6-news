@@ -271,8 +271,19 @@
       "image": "/assets/img/posts/victory-boot-setup.jpg",
       "excerpt": "Historic milestone: VIctory by Marvisak has booted the leaked GTA 6 Xbox Series X build natively on Windows at 30 FPS, reaching menus, saves, and world loading.",
       "draft": false
+    },
+    "victory-nvidia-3858-stars-dlss-belobug-github-takedown-nov28": {
+      "slug": "victory-nvidia-3858-stars-dlss-belobug-github-takedown-nov28",
+      "title": "VIctory-NVIDIA Surges to #1 (64%, 3,858★) With DLSS \u0026 Frame Gen as Belobug \u0026 VIctory-7900XTX Hit GitHub 404",
+      "date": "2026-11-28T04:20:00Z",
+      "tag": "news",
+      "author": "GTA6 Recomp Team",
+      "repo": "victory",
+      "image": "",
+      "excerpt": "trustno1-coder/VIctory-NVIDIA rockets to 3,858★ (#1 at 64%) with DLSS, Frame Generation, 80% story, and 1.0 stability after GitHub removes Belobug and VIctory-7900XTX over Terms of Service.",
+      "draft": false
     }
   },
-  "total_notified": 18,
-  "last_new_post_at": "2026-11-27T14:45:31Z"
+  "total_notified": 19,
+  "last_new_post_at": "2026-11-28T13:37:38Z"
 }
