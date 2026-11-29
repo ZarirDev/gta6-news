@@ -315,8 +315,19 @@
       "image": "",
       "excerpt": "trustno1-coder/VIctory-NVIDIA reaches 7,478★ (#1 at 65%), zm0kiemedia/Neptune_VI goes 404 on GitHub (Catbox source mirror still live), Kelvaroq opens fluxer.gg/k4YJYj37, and Leonida Continued hits 3,356★.",
       "draft": false
+    },
+    "victory-nvidia-7969-stars-25fps-rt-490-prs-nov29": {
+      "slug": "victory-nvidia-7969-stars-25fps-rt-490-prs-nov29",
+      "title": "VIctory-NVIDIA Hits 7,969★ (68%) With v2026.11.29.01: 25+ FPS RT, 490 PRs \u0026 FSR 3 FG",
+      "date": "2026-11-29T12:05:00Z",
+      "tag": "news",
+      "author": "GTA6 Recomp Team",
+      "repo": "victory",
+      "image": "",
+      "excerpt": "trustno1-coder/VIctory-NVIDIA surges to 7,969★ (#1 at 68%) with v2026.11.29.01 merging 490 PRs, hitting 25+ FPS with Ray Tracing on, adding FSR 3 FG for RTX 20/30, and shipping a DLL mod loader.",
+      "draft": false
     }
   },
-  "total_notified": 22,
-  "last_new_post_at": "2026-11-29T10:41:36Z"
+  "total_notified": 23,
+  "last_new_post_at": "2026-11-29T18:53:23Z"
 }
