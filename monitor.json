@@ -326,8 +326,19 @@
       "image": "",
       "excerpt": "trustno1-coder/VIctory-NVIDIA surges to 7,969★ (#1 at 68%) with v2026.11.29.01 merging 490 PRs, hitting 25+ FPS with Ray Tracing on, adding FSR 3 FG for RTX 20/30, and shipping a DLL mod loader.",
       "draft": false
+    },
+    "victory-nvidia-8870-stars-hotfix-v2026-11-29-02-hydra-8gb-nov29": {
+      "slug": "victory-nvidia-8870-stars-hotfix-v2026-11-29-02-hydra-8gb-nov29",
+      "title": "VIctory-NVIDIA Hits 8,870★ \u0026 Ships v2026.11.29.02 Hotfix (393K Slots, 4K Fix) + Hydra 8 GB Autotune",
+      "date": "2026-11-29T19:15:00Z",
+      "tag": "news",
+      "author": "GTA6 Recomp Team",
+      "repo": "victory",
+      "image": "",
+      "excerpt": "trustno1-coder/VIctory-NVIDIA climbs to 8,870★ with hotfix v2026.11.29.02 fixing 4K/ultrawide crashes, FPS drops, tree flicker, and expanding descriptor slots to 393,216; VIctory-Hydra adds 8 GB AMD/Intel VRAM autotune.",
+      "draft": false
     }
   },
-  "total_notified": 23,
-  "last_new_post_at": "2026-11-29T18:53:23Z"
+  "total_notified": 24,
+  "last_new_post_at": "2026-11-30T00:59:05Z"
 }
